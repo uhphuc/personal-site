@@ -13,7 +13,7 @@ const HeroSection: React.FC<SectionProps> = ({ id }) => {
             <p className="hero-description">
               I am a Software developer and systems architect
               with a experience designing, coding, and testing complex systems, and I'm 
-              proficient in C, Java, Python, JavaScript, TypeScript, and Kotlin.
+              proficient in JavaScript, TypeScript, Kotlin, Dart, Java, and C.
             </p>
             <div className="hero-buttons">
               <button className="btn" onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}>

@@ -9,7 +9,12 @@ const Header: React.FC = () => {
       <div className="container">
         <div className="header-content">
           <div className="logo">
-            <h1>uhphuc<span className="logo-dot">.</span>site</h1>
+            <a href="http://uhphuc.site" 
+               rel="noopener noreferrer"
+               className='link_homepage'
+               >
+              <h1>uhphuc<span className="logo-dot">.</span>site</h1>
+            </a>
           </div>
           <NavMenu />
         </div>

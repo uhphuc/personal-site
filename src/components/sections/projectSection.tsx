@@ -4,41 +4,54 @@ import type { SectionProps, Project } from '../../styles';
 const projects: Project[] = [
   {
     id: 1,
+    title: 'E-Voting Server',
+    description: 'Engineered a secure and scalable backend for an online voting system, leveraging Homomorphic Encryption to preserve vote privacy and integrity. Designed RESTful APIs and real-time communication using WebSockets for efficient vote handling.',
+    technologies: ['Node.js', 'Express', 'PostgreSQL', 'Socket.io'],
+    link: 'https://github.com/uhphuc/Evoting_server'
+  },
+  {
+    id: 2,
+    title: 'E-Voting Flutter App',
+    description: 'Developed a cross-platform mobile application enabling secure voting, session management, and real-time updates, delivering a seamless user experience for the E-Voting system.',
+    technologies: ['Flutter', 'Dart', 'WebSockets', 'REST API'],
+    link: 'https://github.com/uhphuc/E_voting_mobile_app'
+  },
+  {
+    id: 3,
     title: 'CRM System',
-    description: 'Developed a Customer Relationship Management (CRM) system to help businesses manage interactions with current and potential customers.',
+    description: 'Designed and implemented a full-stack CRM system to manage customers, deals, and activities, improving data organization and supporting sales workflow optimization.',
     technologies: ['React', 'JavaScript', 'Node.js', 'MySQL', 'Tailwind CSS'],
     link: 'https://github.com/uhphuc/crm_ism'
   },
   {
-    id: 2,
+    id: 4,
     title: 'E-Commerce Platform',
-    description: 'Built an e-commerce platform with full functionality from registration, shopping, payment to order management.',
+    description: 'Built a full-featured e-commerce platform with authentication, product management, shopping cart, and order processing, focusing on performance and responsive UI design.',
     technologies: ['React', 'TypeScript', 'JavaScript', 'Node.js', 'MySQL', 'Tailwind CSS'],
     link: 'https://github.com/MrT2008/Ecommercial_Platform'
   },
   {
-    id: 3,
+    id: 5,
     title: 'Learning Management System',
-    description: 'Developed a learning management system with courses, tests, and progress tracking.',
+    description: 'Developed a learning management system supporting course delivery, assessments, and progress tracking, enhancing the online learning experience.',
     technologies: ['JSP', 'HTML', 'JavaScript', 'Node.js', 'MongoDB', 'Bootstrap'],
     link: 'https://github.com/thientr18/Veducat'
   },
   {
-    id: 4,
+    id: 6,
     title: 'Pokemon Battle Game',
-    description: 'Created a Pokemon battle game with turn-based combat mechanics. Play in terminal using Golang.',
+    description: 'Implemented a terminal-based multiplayer game with turn-based mechanics, utilizing UDP/TCP protocols for real-time communication and synchronization.',
     technologies: ['Golang', 'UDP', 'TCP/IP', 'Crawler'],
     link: 'https://github.com/uhphuc/PokemonUDPGolang'
   },
   {
-    id: 5,
+    id: 7,
     title: 'Pacman Game',
-    description: 'Developed a classic Pacman game, applying AI algorithms for ghost movement and pathfinding.',
+    description: 'Recreated the Pacman game with AI-driven ghost behavior using pathfinding algorithms (BFS, DFS, Flood Fill), demonstrating problem-solving and algorithmic design skills.',
     technologies: ['Java', 'Floodfill Algorithm', 'BFS', 'DFS'],
     link: 'https://github.com/uhphuc/PacmanV'
   }
 ];
-
 const ProjectsSection: React.FC<SectionProps> = ({ id }) => {
   return (
     <section id={id} className="section projects-section">

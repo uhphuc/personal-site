@@ -3,17 +3,18 @@ import type { SectionProps, Skill } from '../../styles';
 
 const skills: Skill[] = [
   { id: 1, name: 'React', level: 95, category: 'Frontend' },
-  { id: 2, name: 'TypeScript', level: 90, category: 'Frontend' },
-  { id: 3, name: 'JavaScript', level: 95, category: 'Frontend' },
-  { id: 4, name: 'Node.js', level: 85, category: 'Backend' },
-  { id: 5, name: 'Express.js', level: 80, category: 'Backend' },
-  { id: 6, name: 'MongoDB', level: 75, category: 'Database' },
-  { id: 7, name: 'PostgreSQL', level: 70, category: 'Database' },
-  { id: 8, name: 'MySQL', level: 90, category: 'Database' },
-  { id: 9, name: 'Docker', level: 70, category: 'DevOps' },
-  { id: 10, name: 'Git', level: 90, category: 'Tools' },
-  { id: 11, name: 'HTML/CSS', level: 95, category: 'Frontend' },
-  { id: 12, name: 'UI/UX Design', level: 75, category: 'Design' }
+  { id: 2, name: 'Dart', level: 90, category: 'Frontend' },
+  { id: 3, name: 'TypeScript', level: 90, category: 'Frontend' },
+  { id: 4, name: 'JavaScript', level: 95, category: 'Frontend' },
+  { id: 5, name: 'Node.js', level: 85, category: 'Backend' },
+  { id: 6, name: 'Express.js', level: 80, category: 'Backend' },
+  { id: 7, name: 'MongoDB', level: 75, category: 'Database' },
+  { id: 8, name: 'PostgreSQL', level: 70, category: 'Database' },
+  { id: 9, name: 'MySQL', level: 90, category: 'Database' },
+  { id: 10, name: 'Docker', level: 70, category: 'DevOps' },
+  { id: 11, name: 'Git', level: 90, category: 'Tools' },
+  { id: 12, name: 'HTML/CSS', level: 95, category: 'Frontend' },
+  { id: 13, name: 'UI/UX Design', level: 75, category: 'Design' }
 ];
 
 const SkillsSection: React.FC<SectionProps> = ({ id }) => {

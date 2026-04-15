@@ -1,5 +1,7 @@
 import React, { useState } from 'react';
 import type { SectionProps } from '../../styles';
+import emailjs from 'emailjs-com';
+import { FaLinkedin, FaGithub, FaFacebook } from 'react-icons/fa';
 
 const ContactSection: React.FC<SectionProps> = ({ id }) => {
   const [formData, setFormData] = useState({
@@ -20,12 +22,25 @@ const ContactSection: React.FC<SectionProps> = ({ id }) => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
-    
-    setTimeout(() => {
-      alert('Thank you for your message! I will get back to you soon.');
+
+    emailjs.send(
+      'service_hatsw4b',
+      'template_ozd1pgw',
+      {
+        form_name: formData.name,
+        form_email: formData.email,
+        form_message: formData.message
+      },
+      'JMOGZZsWlNi0_XaWJ'
+    )
+    .then(() => {
+      alert('Message sent successfully!');
       setFormData({ name: '', email: '', message: '' });
-      setIsSubmitting(false);
-    }, 1000);
+    })
+    .catch(() => {
+      alert('Failed to send message.');
+    })
+    .finally(() => setIsSubmitting(false));
   };
 
   return (
@@ -67,9 +82,15 @@ const ContactSection: React.FC<SectionProps> = ({ id }) => {
             </div>
             
             <div className="social-links">
-              <a href="https://www.linkedin.com/in/unghuynhphuc" className="social-link">LinkedIn</a>
-              <a href="https://github.com/uhphuc" className="social-link">GitHub</a>
-              <a href="https://www.facebook.com/hwiifoo.611.03/" className="social-link">Facebook</a>
+              <a href="https://www.linkedin.com/in/unghuynhphuc" className="social-link" target="_blank" rel="noopener noreferrer">
+                <FaLinkedin /> 
+              </a>
+              <a href="https://github.com/uhphuc" className="social-link" target="_blank" rel="noopener noreferrer">
+                <FaGithub /> 
+              </a>
+              <a href="https://www.facebook.com/hwiifoo.611.03/" className="social-link" target="_blank" rel="noopener noreferrer">
+                <FaFacebook /> 
+              </a>
             </div>
           </div>
           
